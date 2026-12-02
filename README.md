@@ -1,4 +1,4 @@
-# 🥦 Hort+  - Sistema de Gerenciamento de Produtos e Pedidos
+# 🥦 hortplus+  - Sistema de Gerenciamento de Produtos e Pedidos
 
 <p align="center">
   <img src="https://nestjs.com/img/logo-small.svg" width="80" alt="Nest Logo" />
@@ -17,7 +17,7 @@ https://youtu.be/eeEBRQfKApo
 
 ## Sobre o Projeto
 
-O Hort+ é uma aplicação robusta e intuitiva projetada para **otimizar o gerenciamento de produtos, pedidos, carrinhos e usuários em estabelecimentos de hortifruti**. Com uma interface administrativa amigável e uma API eficiente, o sistema facilita as operações diárias, desde o cadastro de novos itens até o acompanhamento detalhado do status de entrega dos pedidos.
+O hortplus+ é uma aplicação robusta e intuitiva projetada para **otimizar o gerenciamento de produtos, pedidos, carrinhos e usuários em estabelecimentos de hortifruti**. Com uma interface administrativa amigável e uma API eficiente, o sistema facilita as operações diárias, desde o cadastro de novos itens até o acompanhamento detalhado do status de entrega dos pedidos.
 
 ### Tecnologias Utilizadas
 
@@ -50,7 +50,7 @@ Este projeto foi construído utilizando as seguintes tecnologias:
 
 ## Como Executar a Aplicação Localmente
 
-Para configurar e rodar o Hort+ em sua máquina local, siga as instruções abaixo para o Back-end e o Front-end.
+Para configurar e rodar o hortplus+ em sua máquina local, siga as instruções abaixo para o Back-end e o Front-end.
 
 ### 1. Pré-requisitos
 
@@ -75,7 +75,7 @@ Certifique-se de ter as seguintes ferramentas instaladas em seu ambiente de dese
     npm install
     ```
 3.  **Configuração do Banco de Dados (SQLite):**
-    O Hort+ utiliza SQLite. O TypeORM, configurado com `synchronize: true`, irá criar automaticamente o arquivo `hortplus.sqlite` na raiz do projeto na primeira execução bem-sucedida do servidor.
+    O hortplus+ utiliza SQLite. O TypeORM, configurado com `synchronize: true`, irá criar automaticamente o arquivo `hortplus.sqlite` na raiz do projeto na primeira execução bem-sucedida do servidor.
     * **Importante:** Se você encontrar erros de `SQLITE_CONSTRAINT` (ex: `NOT NULL constraint failed`) ao iniciar o back-end, pode ser necessário **deletar manualmente** o arquivo `hortplus.sqlite` (localizado na raiz da pasta `nest-app`) antes de reiniciar o servidor para que o TypeORM possa recriar o esquema do banco de dados corretamente.
 4.  **Execute o Back-end em modo de desenvolvimento:**
     ```bash
